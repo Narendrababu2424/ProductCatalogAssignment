@@ -1,6 +1,6 @@
-﻿namespace ProductCatalogMVC.BusinessLogic
+﻿namespace ProductCatalogMVC_Assignment2.Business_Logic_class
 {
-    using ProductCatalogMVC.Models;
+    using ProductCatalogMVC_Assignment2.Models;
 
     public class ProductBL
     {

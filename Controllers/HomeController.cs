@@ -1,8 +1,8 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
-using ProductCatalogMVC.Models;
+using ProductCatalogMVC_Assignment2.Models;
 
-namespace ProductCatalogMVC.Controllers
+namespace ProductCatalogMVC_Assignment2.Controllers
 {
     public class HomeController : Controller
     {

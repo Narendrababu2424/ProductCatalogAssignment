@@ -1,9 +1,13 @@
-﻿@model ProductCatalogMVC.Models.Product
+﻿@model ProductCatalogMVC_Assignment2.Models.Product
+
+@{
+    ViewData["Title"] = "Product Details";
+}
 
 <h2>Product Details</h2>
 
 <div class="card" style="width: 25rem;">
-    <img src="@Model.ImageUrl" class="card-img-top" />
+    <img src="@Model.ImageUrl" class="card-img-top" alt="@Model.ProductName" />
     <div class="card-body">
         <h5 class="card-title">@Model.ProductName</h5>
         <p class="card-text">@Model.Description</p>

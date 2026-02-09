@@ -1,22 +1,21 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using ProductCatalogMVC_Assignment2.Business_Logic_class;
 
-using ProductCatalogMVC.BusinessLogic;
-
-namespace ProductCatalogMVC.Controllers
+namespace ProductCatalogMVC_Assignment2.Controllers
 {
     public class ProductController : Controller
     {
-        private ProductBL productBL = new ProductBL();
+        private readonly ProductBL _productBL = new ProductBL();
 
         public IActionResult ShowAll()
         {
-            var products = productBL.GetAllProducts();
+            var products = _productBL.GetAllProducts();
             return View(products);
         }
 
         public IActionResult ShowById(int id)
         {
-            var product = productBL.GetProductById(id);
+            var product = _productBL.GetProductById(id);
 
             if (product == null)
             {

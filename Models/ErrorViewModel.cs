@@ -1,4 +1,4 @@
-namespace ProductCatalogMVC.Models
+namespace ProductCatalogMVC_Assignment2.Models
 {
     public class ErrorViewModel
     {
